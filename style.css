@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+}
+#home{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+#home img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#circle{
+    height: 60vw;
+    width: 60vw;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    /* background-color: #fff; */
+    border-radius: 50%;
+}
+#circle img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 100%;
+}
+#top{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+#top img{
+    transform: translate(-50%,-50%)rotate(-180deg);
+}
+#circle #top img:nth-child(1){
+    transform: translate(-50%,-50%)rotate(-180deg)scale(2);
+}
+#circle #top img:nth-child(2){
+    transform: translate(-50%,-50%)rotate(-180deg)scale(1.5);
+}
+#circle #top img:nth-child(3){
+    transform: translate(-50%,-50%)rotate(-180deg)scale(1);
+}
+#btm{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+#circle #btm img:nth-child(1){
+    transform: translate(-50%,-50%)scale(2);
+}
+#circle #btm img:nth-child(2){
+    transform: translate(-50%,-50%)scale(1.5);
+}
+#circle #btm img:nth-child(3){
+    transform: translate(-50%,-50%)scale(1);
+}
+#overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+} 
+#smcircle{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 40vw;
+    height: 40vw;
+    border-radius:50%;
+    background-color: #fff;
+}
+#nav{
+    width: 100%;
+    position: absolute;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 55px;
+    /* background-color: red; */
+}
+#nav h1{
+    text-transform: uppercase;
+    font-size: 21px;
+    letter-spacing: -1px;
+    font-weight: 540;
+}
+#bigbox{
+    /* background-color: red; */
+    width: 90px;
+}
+#boxbtm{
+    width: 100%;
+    /* background-color: red; */
+    /* font-family: calc(); */
+    font-size: 14px;
+    margin-top: 8px;
+}
+#boxes{
+    display: flex;
+    height: 15px;
+    width: 90px;
+}
+#boxes #box1{
+    background-color: rgb(212.5, 212.5, 212.5);
+    height: 15px;
+    width: 15px;
+}
+#boxes #box2{
+    background-color:rgb(170, 170, 170);
+    height: 15px;
+    width: 15px;
+}
+#boxes #box3{
+    background-color:rgb(127.5,127.5,127.5);
+    height: 15px;
+    width: 15px;
+}
+#boxes #box4{
+    background-color:rgb(85, 85, 85);
+    height: 15px;
+    width: 15px;
+}
+#boxes #box5{
+    background-color:rgb(42.5, 42.5, 42.5);
+    height: 15px;
+    width: 15px;
+}
+#boxes #box6{
+    background-color:#000;
+    height: 15px;
+    width: 15px;
+}
+#btmnav{
+    height: 10%;
+    width: 100%;
+    bottom: 2%;
+    position: absolute;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 55px;
+    /* background-color: red; */
+}
+#btmnav img{
+    height: 65px;
+    width: 80px;
+    object-fit: cover;
+    /* background-color: red; */
+}
+#centreimg{
+    width: 28vw;
+    /* background-color: red; */
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translate(-100%,-50%);
+    z-index: 999;
+}
+#centreimg h5:nth-child(1){
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+#centreimg h5:nth-child(2){
+    font-weight: 400;
+}
+#centreimg h5:nth-child(3){
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+#centreimg #cimage{
+    position: relative;
+    overflow:hidden;
+    width: 100%;
+    height: 240px;
+    /* background-color: red; */
+}
+#cimage img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#overlay>h1#gallery{
+    position: absolute;
+    bottom: 2%;
+    left: 50%;
+    transform: translate(-50%,0%);
+    font-size: 12vw;
+    font-weight: 400;
+    z-index: 9999;
+    pointer-events: none;
+}
+#gola{
+    width: 4vw;
+    height: 4vw;
+    background-color:#d5a7b4 ;
+    position: absolute;
+    top: 150%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 99999;
+    border-radius: 50%;
+}
+#overlay>h1#pf {
+    position: absolute;
+    bottom: -50%;
+    left: 50%;
+    transform: translate(-50%,0%)rotate(30deg);
+    transform-origin: 0% 50%;
+    color: #fff;
+    font-size: 12vw;
+    font-weight: 400;
+    z-index: 9999;
+    pointer-events: none;
+} 
+
+#pinkpart{
+    position: absolute;
+    top: 120%;
+    left: 0;
+    width: 32vw;
+    height: 30vw;
+    /* padding: 5vw 6vw; */
+    background-color:#d5a7b4 ;
+}
+#pinkpart img{
+    position: absolute;
+    height: 60%;
+    width: 70%;
+    top: 30%;
+    left: 15%;
+}
+
+#home2{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+}
+#htop{
+    position: relative;
+    height: 60%;
+    width: 100%;
+    border-bottom: 2px solid #dadada ;
+    overflow: hidden;
+    /* background-color: #dadada; */
+}
+#htop .circle{
+    position: absolute;
+    top: 150%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    height: 20vw;
+    width: 20vw;
+    border-radius: 50%;
+}
+#htop .pi{
+    left: 42%;
+    /* background-color:#d5a7b4; */
+    background:linear-gradient(to right,#d5a7b4,#d5a7b4)  ;
+    z-index: 9;
+}
+#htop .pu{
+    left: 58%;
+    background-color: #b4aad5;
+}
+#hbtm{
+    position: relative;
+    height: 40%;
+    width: 100%;
+    /* background-color: blue; */
+}
+#hbtm h1{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform:translate(-50%,-50%);
+    font-size: 3.3vw;
+    text-align: center;
+    /* line-height: 1;  */
+    font-weight: 100;
+}
+#hbtm #down{
+    opacity: 0;
+}
+#htop h1{
+    font-size: 27vw;
+    position: absolute;
+    bottom: -14%;
+    font-weight: 100;
+    line-height: 1;
+    left: 150%;
+    z-index: 999;
+    color: #fff;
+}
